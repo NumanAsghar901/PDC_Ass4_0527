@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+# compiled MPI binaries
+mpi_programs/q1a_chain
+mpi_programs/q1b_ring_blocking
+mpi_programs/q1b_ring_nonblocking
+mpi_programs/q1c_alltoall
+mpi_programs/q2a_scatter_reduce_sum
+mpi_programs/q2b_prime_counter
+mpi_programs/q2c_matvec
